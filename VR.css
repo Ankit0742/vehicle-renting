@@ -1,0 +1,155 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #101820;
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    padding: 22px 7%;
+    background: #080d12;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #00d4ff;
+    letter-spacing: 1px;
+}
+
+main {
+    padding: 40px 7%;
+}
+
+.page {
+    display: none;
+    text-align: center;
+    animation: appear .4s ease;
+}
+
+.page.active {
+    display: block;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+    margin-bottom: 15px;
+    font-size: 35px;
+}
+
+p {
+    color: #c5cbd1;
+    margin: 12px 0;
+}
+
+input {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    padding: 14px;
+    margin: 15px auto;
+    border: 1px solid #52606d;
+    border-radius: 8px;
+    background: #202d39;
+    color: white;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+button {
+    background: #00bcd4;
+    color: #07131a;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 7px;
+    margin: 15px 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .3s;
+}
+
+button:hover {
+    background: #00e5ff;
+    transform: translateY(-2px);
+}
+
+.hero-img {
+    width: 90%;
+    max-width: 850px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+    margin: 25px auto;
+}
+
+.cars {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.car {
+    background: #202d39;
+    padding: 15px;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.car:hover {
+    transform: translateY(-6px);
+}
+
+.car img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.car h2 {
+    margin-top: 12px;
+}
+
+.back {
+    background: #455563;
+    color: white;
+}
+
+.summary {
+    background: #202d39;
+    max-width: 450px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+@media(max-width:600px) {
+    main {
+        padding: 25px 5%;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .hero-img {
+        height: 220px;
+    }
+}

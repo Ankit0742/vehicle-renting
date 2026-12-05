@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveEase - Vehicle Rental</title>
+    <link rel="stylesheet" href="VR.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>DriveEase</h2>
+        <span id="userName"></span>
+    </header>
+
+    <main>
+
+        <!-- STEP 1: LOGIN -->
+        <section class="page active" id="login">
+            <h1>Welcome to DriveEase</h1>
+            <p>Create your account to continue</p>
+
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Email Address">
+            <input type="password" id="password" placeholder="Password">
+
+            <button onclick="signup()">Sign Up / Login</button>
+        </section>
+
+        <!-- STEP 2: HOME -->
+        <section class="page" id="home">
+            <h1>Find Your Perfect Ride</h1>
+            <p>Premium cars. Comfortable journeys.</p>
+
+            <img class="hero-img" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1200"
+                alt="Luxury car">
+
+            <button onclick="showPage('vehicles')">Explore Vehicles →</button>
+        </section>
+
+        <!-- STEP 3: VEHICLES -->
+        <section class="page" id="vehicles">
+            <h1>Choose Your Vehicle</h1>
+
+            <div class="cars">
+                <!-- MAHINDRA COLLECTION -->
+
+                <div class="car">
+                    <img src="images/xuv3xo.jpg" alt="Mahindra XUV 3XO">
+                    <h2>Mahindra XUV 3XO</h2>
+                    <p>5 Seater | SUV</p>
+                    <p>₹3,000 / day</p>
+                    <button onclick="selectCar('Mahindra XUV 3XO',3000)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="images/thar.jpg" alt="Mahindra Thar">
+                    <h2>Mahindra Thar</h2>
+                    <p>4 Seater | SUV</p>
+                    <p>₹4,500 / day</p>
+                    <button onclick="selectCar('Mahindra Thar',4500)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="images/scorpio-n.jpg" alt="Scorpio N">
+                    <h2>Mahindra Scorpio-N</h2>
+                    <p>7 Seater | SUV</p>
+                    <p>₹5,000 / day</p>
+                    <button onclick="selectCar('Mahindra Scorpio-N',5000)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="images/xuv7xo.jpg" alt="XUV 7XO">
+                    <h2>Mahindra XUV 7XO</h2>
+                    <p>Premium SUV</p>
+                    <p>₹4,500 / day</p>
+                    <button onclick="selectCar('Mahindra XUV 7XO',4500)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="images/thar-roxx.jpg" alt="Thar Roxx">
+                    <h2>Mahindra Thar ROXX</h2>
+                    <p>5 Seater | SUV</p>
+                    <p>₹5,000 / day</p>
+                    <button onclick="selectCar('Mahindra Thar ROXX',5000)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="images/scorpio-classic.jpg" alt="Scorpio Classic">
+                    <h2>Scorpio Classic</h2>
+                    <p>7 Seater | SUV</p>
+                    <p>₹4,000 / day</p>
+                    <button onclick="selectCar('Scorpio Classic',4000)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="images/bolero-neo.jpg" alt="Bolero Neo">
+                    <h2>Bolero Neo</h2>
+                    <p>7 Seater | SUV</p>
+                    <p>₹3,000 / day</p>
+                    <button onclick="selectCar('Bolero Neo',3000)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="images/bolero.jpg" alt="Bolero">
+                    <h2>Mahindra Bolero</h2>
+                    <p>7 Seater | SUV</p>
+                    <p>₹2,800 / day</p>
+                    <button onclick="selectCar('Mahindra Bolero',2800)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="images/bolero-neo-plus.jpg" alt="Bolero Neo Plus">
+                    <h2>Bolero Neo Plus</h2>
+                    <p>9 Seater | SUV</p>
+                    <p>₹3,500 / day</p>
+                    <button onclick="selectCar('Bolero Neo Plus',3500)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="images/xuv400.jpg" alt="XUV 400">
+                    <h2>Mahindra XUV400</h2>
+                    <p>Electric SUV</p>
+                    <p>₹3,500 / day</p>
+                    <button onclick="selectCar('XUV400',3500)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="images/xuv3xo-ev.jpg" alt="XUV 3XO EV">
+                    <h2>XUV 3XO EV</h2>
+                    <p>Electric SUV</p>
+                    <p>₹3,500 / day</p>
+                    <button onclick="selectCar('XUV 3XO EV',3500)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="images/be6.jpg" alt="Mahindra BE 6">
+                    <h2>Mahindra BE 6</h2>
+                    <p>Electric SUV</p>
+                    <p>₹5,000 / day</p>
+                    <button onclick="selectCar('Mahindra BE 6',5000)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="images/xev9e.jpg" alt="Mahindra XEV 9e">
+                    <h2>Mahindra XEV 9e</h2>
+                    <p>Electric Coupe SUV</p>
+                    <p>₹5,500 / day</p>
+                    <button onclick="selectCar('Mahindra XEV 9e',5500)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="images/xev9s.jpg" alt="Mahindra XEV 9S">
+                    <h2>Mahindra XEV 9S</h2>
+                    <p>Electric 7 Seater SUV</p>
+                    <p>₹5,500 / day</p>
+                    <button onclick="selectCar('Mahindra XEV 9S',5500)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800" alt="Porsche">
+                    <h2>Porsche 911</h2>
+                    <p>₹12,000 / day</p>
+                    <button onclick="selectCar('Porsche 911',12000)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800" alt="BMW">
+                    <h2>BMW M4</h2>
+                    <p>₹9,000 / day</p>
+                    <button onclick="selectCar('BMW M4',9000)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800" alt="Audi">
+                    <h2>Audi R8</h2>
+                    <p>₹10,000 / day</p>
+                    <button onclick="selectCar('Audi R8',10000)">Select Car</button>
+                </div>
+
+                <div class="car">
+                    <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800" alt="SUV">
+                    <h2>Range Rover</h2>
+                    <p>₹8,000 / day</p>
+                    <button onclick="selectCar('Range Rover',8000)">Select Car</button>
+                </div>
+
+            </div>
+
+            <button class="back" onclick="showPage('home')">← Back</button>
+        </section>
+
+        <!-- STEP 4: CAR DETAILS -->
+        <section class="page" id="details">
+            <h1>Vehicle Details</h1>
+            <h2 id="carName"></h2>
+            <h3 id="carPrice"></h3>
+            <p>Premium comfort | Professional service | Easy booking</p>
+
+            <button onclick="showPage('booking')">Continue →</button>
+            <button class="back" onclick="showPage('vehicles')">← Back</button>
+        </section>
+
+        <!-- STEP 5: BOOKING -->
+        <section class="page" id="booking">
+            <h1>Booking Details</h1>
+
+            <input type="text" id="pickup" placeholder="Pickup Location">
+            <label>Pickup Date</label>
+            <input type="date" id="date">
+            <label>Number of Days</label>
+            <input type="number" id="days" min="1" value="1">
+
+            <button onclick="confirmBooking()">Confirm Booking</button>
+            <button class="back" onclick="showPage('details')">← Back</button>
+        </section>
+
+        <!-- STEP 6: CONFIRMATION -->
+        <section class="page" id="confirmation">
+            <h1>Booking Confirmed!</h1>
+            <p>Your booking details:</p>
+
+            <div class="summary">
+                <p id="summaryName"></p>
+                <p id="summaryCar"></p>
+                <p id="summaryDate"></p>
+                <p id="summaryLocation"></p>
+                <h2 id="summaryTotal"></h2>
+            </div>
+
+            <button onclick="showPage('home')">Back to Home</button>
+        </section>
+
+    </main>
+
+    <script src="Script.js"></script>
+</body>
+
+</html>
